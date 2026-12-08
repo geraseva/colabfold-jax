@@ -49,8 +49,8 @@ def build_data():
           f'Could not find {path}. If libcifpp is installed in a'
           ' non-standard location, please set the LIBCIFPP_DATA_DIR environment'
           ' variable to the directory where libcifpp is installed.' \
-          f'Try: mkdir -p {pathlib.Path(site_path)}share/libcifpp  ; '
-          f'wget -O {pathlib.Path(site_path)}share/libcifpp/components.cif https://files.wwpdb.org/pub/pdb/data/monomers/components.cif'
+          f'Try: mkdir -p {pathlib.Path(site_path)}/share/libcifpp  ; '
+          f'wget -O {pathlib.Path(site_path)}/share/libcifpp/components.cif https://files.wwpdb.org/pub/pdb/data/monomers/components.cif'
       )
 
   out_root = resources.files(alphafold3.constants.converters)
